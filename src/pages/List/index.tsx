@@ -199,7 +199,6 @@ export default function DenseTable() {
                 confirmationText: 'Sim',
                 cancellationText: 'Não',
                 dialogProps: {
-                    open: true,
                     maxWidth: 'xs',
                 }
             })
